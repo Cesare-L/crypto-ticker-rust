@@ -21,7 +21,7 @@ A live cryptocurrency price ticker for your terminal, written in Rust.
 ## Install and run
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/crypto-ticker.git
+git clone https://github.com/Cesare-L/crypto-ticker-rust.git
 cd crypto-ticker
 cargo run --release
 ```
@@ -29,7 +29,7 @@ cargo run --release
 Or install it as a command:
 
 ```bash
-cargo install --git https://github.com/YOUR_USERNAME/crypto-ticker
+cargo install --git https://github.com/Cesare-L/crypto-ticker-rust
 crypto-ticker --coins btc,eth,sol
 ```
 
